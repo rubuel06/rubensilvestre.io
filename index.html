@@ -8,28 +8,26 @@
 </head>
 <body>
 
-    <!-- Menú de navegació accessible -->
     <header class="navbar">
         <nav>
             <div class="logo"><span>Rubén Silvestre Casanova</span></div>
             <ul class="nav-links">
                 <li><a href="#about">Sobre mi</a></li>
-                <li><a href="#skills">Habilitats</a></li>
+                <li><a href="#skills">Coneixements informàtics</a></li>
                 <li><a href="#projects">Projectes</a></li>
-                <li><a href="#education">Formació i Pràctiques</a></li>
+                <li><a href="#formacio">Formació Reglada</a></li>
+                <li><a href="#experiencia">Experiència Laboral</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Presentació -->
     <section class="hero">
         <div class="hero-content">
             <h1>Hola, soc <span>Rubén Silvestre</span></h1>
-            <p>Estudiant de Desenvolupament d'Aplicacions Multiplataforma (DAM)</p>
+            <p>Estudiant de Desenvolupament d'Aplicacions Multiplataforma</p>
         </div>
     </section>
 
-    <!-- Dades Personals i Sobre mi -->
     <section id="about" class="about-section">
         <div class="profile-frame">
             <img class="profile-img" src="foto.png" alt="Foto de Rubén Silvestre">
@@ -47,9 +45,8 @@
         </div>
     </section>
 
-    <!-- Habilitats -->
     <section id="skills" class="services-section">
-        <h3>HABILITATS I CONEIXEMENTS</h3>
+        <h3>Coneixements informàtics</h3>
         <div class="grid">
             <div class="card">
                 <h4>Programació</h4>
@@ -66,64 +63,41 @@
         </div>
     </section>
 
-    <!-- Projectes amb filtre (Sense les pràctiques) -->
     <section id="projects" class="projects-section">
         <h3>PROJECTES</h3>
 
-        <!-- Botons de filtre -->
         <div class="filter-buttons">
             <button class="filter-btn active" data-filter="all">Tots</button>
-            <button class="filter-btn" data-filter="web">Desenvolupament Web</button>
+            <button class="filter-btn" data-filter="web">Desenvolupament Mòbil</button>
             <button class="filter-btn" data-filter="altres">Altres Projectes</button>
         </div>
 
         <div class="grid">
             <div class="card project-card" data-category="web">
-                <h4>Portafolis Web Personal</h4>
-                <p>Disseny i desenvolupament d'un portafolis accessible i simple fet amb HTML, CSS i JavaScript.</p>
-                <div class="tags">
-                    <span class="tag">HTML</span>
-                    <span class="tag">CSS</span>
-                    <span class="tag">JavaScript</span>
-                </div>
+                <h4>Sense projectes mòbils </h4>
+                <p>No hi ha cap projecte.</p>
+
             </div>
 
-            <!-- Espai preparat per al teu pròxim projecte -->
-            <div class="card project-card" data-category="web">
-                <h4>Pròxim Projecte Web</h4>
-                <p>Espai reservat per afegir pròxims treballs o projectes de classe.</p>
-                <div class="tags">
-                    <span class="tag">En procés</span>
-                </div>
-            </div>
-
-            <!-- Espai preparat per a un altre projecte -->
             <div class="card project-card" data-category="altres">
-                <h4>Pròxim Projecte d'Aplicació</h4>
-                <p>Espai reservat per a pròximes aplicacions o exercicis de programació.</p>
-                <div class="tags">
-                    <span class="tag">En procés</span>
+                <h4>Sense altres projectes</h4>
+                <p>No hi ha cap projecte.</p>
+        
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Formacions, Certificats i Pràctiques en Empresa -->
-    <section id="education" class="experience-section">
-        <h3>FORMACIÓ, CERTIFICATS I PRÀCTIQUES</h3>
+   
+    <section id="formacio" class="experience-section">
+        <h3>Formació reglada</h3>
         
         <div class="timeline">
             <div class="timeline-item">
                 <span class="year">2025 – Actualitat</span>
                 <h4>CFGS Desenvolupament d'Aplicacions Multiplataforma (DAM)</h4>
                 <p>INS Baix Camp (Reus)</p>
-            </div>
-
-            <div class="timeline-item">
-                <span class="year">2024 – 2025</span>
-                <h4>Pràctiques en Empresa (376 hores)</h4>
-                <p>Sony (Reus) – Atenció al client, suport tècnic, instal·lació i configuració d'equips.</p>
-            </div>
+            </div>  
 
             <div class="timeline-item">
                 <span class="year">2023 – 2025</span>
@@ -133,7 +107,17 @@
         </div>
     </section>
 
-    <!-- Fitxer JavaScript extern -->
+    <section id="experiencia" class="experience-section">
+        <h3>Experiència laboral</h3>
+        <div class="timeline">
+            <div class="timeline-item">
+                <span class="year">2024 – 2025</span>
+                <h4>Pràctiques en Empresa (376 hores)</h4>
+                <p>Sony (Reus) – Atenció al client, suport tècnic, instal·lació i configuració d'equips.</p>
+            </div>
+        </div>
+    </section>   
+
     <script src="java.js"></script>
 </body>
 </html>

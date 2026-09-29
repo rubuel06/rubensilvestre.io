@@ -5,15 +5,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     filterButtons.forEach(button => {
         button.addEventListener('click', () => {
-            // Treure la classe activa de tots els botons
             filterButtons.forEach(btn => btn.classList.remove('active'));
             
-            // Afegir la classe activa al botó seleccionat
             button.classList.add('active');
 
             const filterValue = button.getAttribute('data-filter');
 
-            // Filtrar les targetes de projectes
             projectCards.forEach(card => {
                 const category = card.getAttribute('data-category');
                 
